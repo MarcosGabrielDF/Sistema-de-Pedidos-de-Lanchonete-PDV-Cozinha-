@@ -1,2 +1,8 @@
+"""Pacote principal do Sistema de Pedidos de Lanchonete."""
+
+from ultimo_trabalho.sistema import iniciar_sistema
+
+
 def main() -> None:
-    print("Hello from ultimo-trabalho!")
+    """Ponto de entrada CLI definido no pyproject.toml."""
+    iniciar_sistema()
